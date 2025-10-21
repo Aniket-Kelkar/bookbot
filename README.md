@@ -1,4 +1,4 @@
-# bookbot
-# building Book Bot - a Python program that analyzes novels and prints a statistical report of the word and character usage found within. Our learning goals are to:
+bookbot
+building Book Bot - a Python program that analyzes novels and prints a statistical report of the word and character usage found within. Our learning goals are to:
 
-BookBot is my first [Boot.dev](https://www.boot.dev) project!
+BookBot is my first [anchor domain](change this url) project!
